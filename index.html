@@ -1,0 +1,507 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rima Anggraeni | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family: 'Inter', sans-serif;
+background:#f5f7fa;
+color:#333;
+line-height:1.6;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+section{
+padding:80px 0;
+}
+
+h1,h2,h3{
+margin-bottom:20px;
+}
+
+h2{
+font-size:28px;
+}
+
+p{
+margin-bottom:15px;
+}
+
+img{
+max-width:100%;
+}
+
+/* NAV */
+
+nav{
+position:fixed;
+width:100%;
+background:white;
+box-shadow:0 2px 8px rgba(0,0,0,0.08);
+z-index:999;
+}
+
+nav .container{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 0;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+margin-left:20px;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+margin-top:80px;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+}
+
+.hero-text h1{
+font-size:36px;
+}
+
+.hero-text h3{
+font-weight:500;
+color:#555;
+margin-bottom:15px;
+}
+
+.hero-img{
+flex:1;
+text-align:center;
+}
+
+.hero-img img{
+width:260px;
+height:260px;
+border-radius:50%;
+object-fit:cover;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* BUTTONS */
+
+.btn{
+display:inline-block;
+padding:12px 22px;
+border-radius:8px;
+text-decoration:none;
+margin-right:10px;
+margin-top:10px;
+font-weight:500;
+transition:0.3s;
+}
+
+.btn-primary{
+background:#4285F4;
+color:white;
+}
+
+.btn-secondary{
+background:#EA4335;
+color:white;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* TIMELINE */
+
+.timeline{
+border-left:3px solid #4285F4;
+padding-left:20px;
+}
+
+.timeline-item{
+margin-bottom:25px;
+}
+
+/* SKILLS */
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.skill-card{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.07);
+}
+
+.progress{
+height:8px;
+background:#ddd;
+border-radius:6px;
+overflow:hidden;
+margin-top:10px;
+}
+
+.progress span{
+display:block;
+height:100%;
+background:#4285F4;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.project-card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 5px 18px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-5px);
+}
+
+/* CERTIFICATIONS */
+
+.cert-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.cert-card{
+background:white;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+overflow:hidden;
+}
+
+.cert-card img{
+height:160px;
+width:100%;
+object-fit:cover;
+}
+
+.cert-card h3{
+padding:15px;
+font-size:18px;
+}
+
+/* CONTACT */
+
+.contact a{
+color:#4285F4;
+text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+background:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+font-size:14px;
+color:#666;
+}
+
+/* ANIMATION */
+
+.reveal{
+opacity:0;
+transform:translateY(40px);
+transition:all 0.8s ease;
+}
+
+.reveal.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+nav .container{
+flex-direction:column;
+}
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+<nav>
+<div class="container">
+<h3>Rima Portfolio</h3>
+<div>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+
+<section class="container hero">
+
+<div class="hero-text">
+<h1>Hello, I'm Rima Anggraeni 👋</h1>
+<h3>Informatics Student | UI/UX Enthusiast | Aspiring Google Student Ambassador 2026</h3>
+
+<p>
+I am a second-semester Informatics Engineering student at Siliwangi University with a strong passion for Graphic Design and Visual Communication. I am highly detail-oriented, which has helped me maintain a 3.92 GPA.
+</p>
+
+<p>
+I specialize in translating complex logical systems into user-friendly visual designs and am committed to leveraging technical knowledge to solve problems effectively.
+</p>
+
+<a href="#projects" class="btn btn-primary">Explore My Work</a>
+<a href="cv.pdf" download class="btn btn-secondary">Download CV</a>
+
+</div>
+
+<div class="hero-img">
+<img src="profile-pic.jpg" alt="Rima Anggraeni">
+</div>
+
+</section>
+
+
+<section id="about" class="container reveal">
+
+<h2>About Me</h2>
+
+<p>
+My journey blends logical analysis with creative expression. I love finding the sweet spot where technology meets functional, beautiful design.
+</p>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<strong>Dec 2025 - Present</strong><br>
+Siliwangi University (Bachelor of Informatics). GPA: 3.92/4.00.
+</div>
+
+<div class="timeline-item">
+<strong>Aug 2021 - Jun 2024</strong><br>
+SMAN 7 Tasikmalaya (Science Major).
+</div>
+
+<div class="timeline-item">
+<strong>2020 - 2022</strong><br>
+Arts Extracurricular Member. Actively participated in creative school programs, developing teamwork and visual storytelling abilities.
+</div>
+
+<div class="timeline-item">
+<strong>2020</strong><br>
+National Biology Competition Participant. Represented my school at the national level, enhancing research and critical thinking skills.
+</div>
+
+</div>
+
+</section>
+
+
+<section id="skills" class="container reveal">
+
+<h2>Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill-card">
+<h3>Graphic Design (Canva)</h3>
+<div class="progress"><span style="width:90%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>Video Editing (CapCut)</h3>
+<div class="progress"><span style="width:85%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>Microsoft Office Suite</h3>
+<div class="progress"><span style="width:88%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>Basic UI Design Principles</h3>
+<div class="progress"><span style="width:80%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>Creative Thinking</h3>
+<div class="progress"><span style="width:92%"></span></div>
+</div>
+
+<div class="skill-card">
+<h3>Problem Solving</h3>
+<div class="progress"><span style="width:88%"></span></div>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="projects" class="container reveal">
+
+<h2>Academic Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>Web-Based Community Reporting System</h3>
+
+<p><strong>Computational Thinking Course Project (Sep 2025)</strong></p>
+
+<p>
+Designed a community reporting system for West Java Province based on the 4 pillars of Computational Thinking. My role focused heavily on User Interface (UI) conceptualization to ensure real-time updates are visually accessible and easy to understand for the general public.
+</p>
+
+</div>
+
+
+<div class="project-card">
+<h3>Simple Decoder for Data Security</h3>
+
+<p><strong>Calculus Course Project (Sep 2025)</strong></p>
+
+<p>
+Developed a basic decoding system for data protection as a practical implementation of mathematical logic. I managed the visual data structure to ensure decoded information is presented clearly and systematically to the user.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="container reveal">
+
+<h2>Achievements & Certifications</h2>
+
+<div class="cert-grid">
+
+<div class="cert-card">
+<img src="cert-math.jpg" alt="1st Place Math Olympiad">
+<h3>1st Place - National Mathematics Olympiad (Jan 2025)</h3>
+</div>
+
+<div class="cert-card">
+<img src="cert-revou.jpg" alt="RevoU Certificate">
+<h3>Intro to Data Analytics - RevoU (Feb 2026)</h3>
+</div>
+
+<div class="cert-card">
+<img src="cert-science.jpg" alt="Chemistry Certificate">
+<h3>14th Place - National Chemistry Olympiad (Jan 2025)</h3>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact" class="container reveal contact">
+
+<h2>Contact</h2>
+
+<p>Email: <a href="mailto:rimanggraeni98@gmail.com">rimanggraeni98@gmail.com</a></p>
+
+<p>Phone: +62 8820-0237-4119</p>
+
+<p>LinkedIn: <a href="https://www.linkedin.com/in/rima-anggraeni-60b62a3b2" target="_blank">Rima Anggraeni</a></p>
+
+<p>Instagram: <a href="https://instagram.com/rmagrni_" target="_blank">@rmagrni_</a></p>
+
+
+</section>
+
+
+<footer>
+Designed and built with passion by Rima Anggraeni - 2026
+</footer>
+
+
+<script>
+
+function reveal(){
+
+var reveals = document.querySelectorAll(".reveal");
+
+for(var i=0;i<reveals.length;i++){
+
+var windowHeight = window.innerHeight;
+
+var elementTop = reveals[i].getBoundingClientRect().top;
+
+var elementVisible = 100;
+
+if(elementTop < windowHeight - elementVisible){
+reveals[i].classList.add("active");
+}
+
+}
+
+}
+
+window.addEventListener("scroll", reveal);
+
+</script>
+
+</body>
+</html>
